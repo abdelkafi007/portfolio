@@ -393,7 +393,7 @@ function TerminalOverlay({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-6 lg:justify-end lg:pr-[7%] bg-[#0B0C0E]/75 backdrop-blur-[4px] transition-all overflow-hidden pointer-events-auto"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 lg:justify-end lg:pr-[7%] bg-[#0B0C0E]/75 backdrop-blur-[4px] transition-all overflow-hidden pointer-events-auto"
       onClick={handleClose}
     >
       <div
@@ -402,7 +402,7 @@ function TerminalOverlay({
         aria-modal="true"
         aria-labelledby="terminal-title"
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full sm:max-w-lg lg:max-w-xl bg-[#121316] border-t sm:border border-neutral-800/90 rounded-t-xl sm:rounded-lg shadow-xl shadow-black/40 font-sans flex flex-col max-h-[85vh] overflow-hidden"
+        className="relative w-full sm:max-w-lg lg:max-w-xl bg-[#121316] border border-neutral-800/90 rounded-lg shadow-xl shadow-black/40 font-sans flex flex-col max-h-[85vh] overflow-hidden"
       >
 
         {/* Modal Header — Fixed at the top */}
@@ -1567,6 +1567,18 @@ const PROJECTS_DATA: Record<string, Project> = {
           'Detailed writeups and walkthroughs covering all 34 levels of the OverTheWire Bandit wargame. Demonstrates practical mastery of Linux command-line tools, file permissions, network socket interaction, SSH tunneling, cron exploitation, and setuid privilege escalation without shortcuts.',
         stack: ['Linux CLI', 'SUID PrivEsc', 'SSH Tunneling', 'Cron Exploitation', '100% Solved'],
         link: 'https://github.com/abdelkafi007/OverTheWire-Bandit-Writeups',
+        linkLabel: 'View on GitHub',
+      },
+      {
+        id: 'threat_intel',
+        name: 'Threat Intel Triage',
+        tagline: 'Async CLI for SOC analysts — VirusTotal & AbuseIPDB triage',
+        badge: 'SOC Tooling',
+        title: 'Threat Intel Triage CLI',
+        description:
+          'A fast, automated command-line tool built for SOC analysts. Automatically classifies indicators (IPv4, Domain, MD5, SHA256), queries VirusTotal and AbuseIPDB asynchronously, and outputs a color-coded verdict table (CRITICAL / SUSPICIOUS / SAFE) based on a custom scoring engine. Zero manual tab-switching.',
+        stack: ['Python 3', 'httpx & asyncio', 'Typer & Rich', 'VirusTotal API', 'AbuseIPDB API'],
+        link: 'https://github.com/abdelkafi007/Threat-Intel',
         linkLabel: 'View on GitHub',
       },
     ],
