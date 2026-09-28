@@ -1528,7 +1528,7 @@ const PROJECTS_DATA: Record<string, Project> = {
     tagline: 'Defensive software, infrastructure daemons, and CTF exploit solutions',
     description:
       'Core defensive software, infrastructure daemons, and CTF exploit solutions. Select a blade server unit below to inspect architecture, threat detection logic, and source code.',
-    stack: ['SentinelSOC', 'Minecraft Ops', 'OverTheWire Bandit', 'Python 3.11', 'Linux Systemd', 'SUID PrivEsc'],
+    stack: ['SentinelSOC', 'Cloud IAM Reachability', 'Minecraft Ops', 'OverTheWire Bandit', 'Python 3.11', 'Linux Systemd', 'SUID PrivEsc'],
     position: [-6.8, 0, -3.2],
     label: 'Projects',
     color: '#1F9D6B',
@@ -1579,6 +1579,18 @@ const PROJECTS_DATA: Record<string, Project> = {
           'A fast, automated command-line tool built for SOC analysts. Automatically classifies indicators (IPv4, Domain, MD5, SHA256), queries VirusTotal and AbuseIPDB asynchronously, and outputs a color-coded verdict table (CRITICAL / SUSPICIOUS / SAFE) based on a custom scoring engine. Zero manual tab-switching.',
         stack: ['Python 3', 'httpx & asyncio', 'Typer & Rich', 'VirusTotal API', 'AbuseIPDB API'],
         link: 'https://github.com/abdelkafi007/Threat-Intel',
+        linkLabel: 'View on GitHub',
+      },
+      {
+        id: 'cloud_iam_reachability',
+        name: 'Cloud IAM Reachability Engine',
+        tagline: 'Identity and Access Management reachability analyzer',
+        badge: 'Cloud Security',
+        title: 'Cloud IAM Reachability Engine',
+        description:
+          'A security tool designed to analyze and graph Identity and Access Management (IAM) reachability in cloud environments. Helps in identifying misconfigurations, privilege escalation paths, and auditing cloud identities effectively.',
+        stack: ['Cloud Security', 'IAM', 'Privilege Escalation', 'Auditing'],
+        link: 'https://github.com/abdelkafi007/cloud-iam-reachability-engine',
         linkLabel: 'View on GitHub',
       },
     ],
