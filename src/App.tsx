@@ -1528,7 +1528,7 @@ const PROJECTS_DATA: Record<string, Project> = {
     tagline: 'Defensive software, infrastructure daemons, and CTF exploit solutions',
     description:
       'Core defensive software, infrastructure daemons, and CTF exploit solutions. Select a blade server unit below to inspect architecture, threat detection logic, and source code.',
-    stack: ['SentinelSOC', 'Cloud IAM Reachability', 'Minecraft Ops', 'OverTheWire Bandit', 'Python 3.11', 'Linux Systemd', 'SUID PrivEsc'],
+    stack: ['SentinelSOC', 'Cloud IAM Reachability', 'Microjail', 'Minecraft Ops', 'OverTheWire Bandit', 'Python 3.11', 'Linux Systemd'],
     position: [-6.8, 0, -3.2],
     label: 'Projects',
     color: '#1F9D6B',
@@ -1591,6 +1591,18 @@ const PROJECTS_DATA: Record<string, Project> = {
           'A security tool designed to analyze and graph Identity and Access Management (IAM) reachability in cloud environments. Helps in identifying misconfigurations, privilege escalation paths, and auditing cloud identities effectively.',
         stack: ['Cloud Security', 'IAM', 'Privilege Escalation', 'Auditing'],
         link: 'https://github.com/abdelkafi007/cloud-iam-reachability-engine',
+        linkLabel: 'View on GitHub',
+      },
+      {
+        id: 'microjail',
+        name: 'Microjail',
+        tagline: 'Minimal Linux container runtime in C',
+        badge: 'Systems Programming',
+        title: 'Microjail',
+        description:
+          'A minimal, OCI-inspired Linux container runtime written from scratch in C. Isolates processes using namespaces, pivot_root, cgroups v2 resource limits, and a seccomp-BPF syscall firewall.',
+        stack: ['C', 'Linux Namespaces', 'cgroups v2', 'seccomp-BPF', 'Container Runtime'],
+        link: 'https://github.com/abdelkafi007/microjail',
         linkLabel: 'View on GitHub',
       },
     ],
