@@ -1528,7 +1528,7 @@ const PROJECTS_DATA: Record<string, Project> = {
     tagline: 'Defensive software, infrastructure daemons, and CTF exploit solutions',
     description:
       'Core defensive software, infrastructure daemons, and CTF exploit solutions. Select a blade server unit below to inspect architecture, threat detection logic, and source code.',
-    stack: ['SentinelSOC', 'Cloud IAM Reachability', 'Microjail', 'Minecraft Ops', 'OverTheWire Bandit', 'Python 3.11', 'Linux Systemd'],
+    stack: ['SentinelSOC', 'SSH Honeypot', 'Cloud IAM Reachability', 'Microjail', 'Threat Intel', 'Minecraft Ops', 'Linux / Docker'],
     position: [-6.8, 0, -3.2],
     label: 'Projects',
     color: '#1F9D6B',
@@ -1603,6 +1603,18 @@ const PROJECTS_DATA: Record<string, Project> = {
           'A minimal, OCI-inspired Linux container runtime written from scratch in C. Isolates processes using namespaces, pivot_root, cgroups v2 resource limits, and a seccomp-BPF syscall firewall.',
         stack: ['C', 'Linux Namespaces', 'cgroups v2', 'seccomp-BPF', 'Container Runtime'],
         link: 'https://github.com/abdelkafi007/microjail',
+        linkLabel: 'View on GitHub',
+      },
+      {
+        id: 'ssh_honeypot',
+        name: 'SSH Honeypot',
+        tagline: 'Adversary deception, intrusion telemetry, and threat intelligence collection',
+        badge: 'Deception Engineering',
+        title: 'SSH Honeypot',
+        description:
+          'An interactive, containerized SSH honeypot deployment utilizing Cowrie on Debian Bookworm. Emulates an authentic Linux userland to deceive adversaries, capturing brute-force authentication velocity, cryptographic HASSH fingerprints, real-time TTY session replays, and isolated malware payloads.',
+        stack: ['Cowrie', 'Docker', 'Debian Bookworm', 'HASSH', 'Threat Intelligence', 'TTY Stream Capture'],
+        link: 'https://github.com/abdelkafi007/SSH-Honeypot',
         linkLabel: 'View on GitHub',
       },
     ],
